@@ -13,3 +13,6 @@ print(http_status(200)) # Output: OK
 print(http_status(404)) # Output: Not Found
 print(http_status(500)) # Output: Internal Server Error
 print(http_status(403)) # Output: Unknown status
+
+
+# Isme break ki zrurat nahi hoti hai ye ek bar me ek hi ptrint krta hai
