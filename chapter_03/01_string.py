@@ -1,6 +1,6 @@
 name = 'praveen_maurya'
 
-name_short= name[0:5]  #start at index 0 all the way till 4 (excluding index 4x)
+name_short= name[0:5]  #start at index 0 all the way till 4 (excluding index 5)
 print(name_short)
 
 c =len(name)
